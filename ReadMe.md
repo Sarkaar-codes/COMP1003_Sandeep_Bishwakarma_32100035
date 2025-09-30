@@ -1,0 +1,1 @@
+This is my Python assesment in which I will be building GUI along with functions such as barchart, piechart using provided csv file.
